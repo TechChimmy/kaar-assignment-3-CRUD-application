@@ -1,0 +1,10 @@
+[
+  {
+    "id": "eeba2589-60a5-4fda-a0fd-3f227a89baac",
+    "username": "John Doe",
+    "useremail": "john@example.com",
+    "password": "password123",
+    "address": "123 Main St, Chennai",
+    "mobile": "9876543210"
+  }
+]
